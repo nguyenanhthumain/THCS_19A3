@@ -1,0 +1,5 @@
+can_nang = float(input("Nhập cân nặng : "))
+chieu_cao = float(input("Nhập chiều cao : "))
+bmi = can_nang / (chieu_cao * chieu_cao)
+bmi = round(bmi, 2)
+print("Chỉ số BMI của bạn là:",bmi)
