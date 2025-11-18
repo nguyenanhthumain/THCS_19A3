@@ -1,0 +1,20 @@
+tu = int(input("Nhập tử số: "))
+mau = int(input("nhập mẫu số: "))
+if mau == 0:
+    print(f"không tồn tại vì mẫu k dc bằng 0: ")
+else: 
+    ucln = 1  
+    for i in range(1, min(tu, mau) + 1):
+        if tu % i == 0 and mau % i == 0: 
+            uncln = i 
+
+if tu < 0 and mau < 0: 
+    tu_moi = -tu // ucln 
+    mau_moi = -mau // ucln 
+elif tu < 0 or  mau >0: 
+    tu_moi = -tu // ucln 
+    mau_moi = abs(mau) // ucln 
+else: 
+    tu_moi = tu // ucln 
+    mau_moi = mau // ucln 
+    print(f" phân số đã rút gọn: {tu_moi}/{mau_moi}")

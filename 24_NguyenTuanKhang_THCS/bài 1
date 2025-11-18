@@ -1,0 +1,13 @@
+# nhập số 
+x = int(input("Nhập 1 số để kiểm tra: "))
+
+# kiểm tra số âm 
+if x < 0: 
+    print(f"{x} không phải là số chính phương.")
+else:
+# tính căn bậc 2 ktra có phải số nguyên k
+    can_bac_2 = x ** 0.5 
+    if can_bac_2 == int(can_bac_2):
+        print(f"{x} là số chính phương.")
+    else: 
+        print(f"{x} không là số chính phương.")

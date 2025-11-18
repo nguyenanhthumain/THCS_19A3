@@ -1,0 +1,6 @@
+a = int(input("nhập số thứ nhất: "))
+b = int(input("nhập số thứ hai: "))
+
+while b != 0: 
+    a, b = b, a % b 
+print(f"UCLN của hai số là: {a}")
