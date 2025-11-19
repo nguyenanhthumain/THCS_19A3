@@ -1,4 +1,4 @@
-import math
+
 n = int(input("nhập vào 1 số: "))
 i = 0
 while i <= n:
