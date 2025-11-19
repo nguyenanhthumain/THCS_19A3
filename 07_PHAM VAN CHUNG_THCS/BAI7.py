@@ -1,0 +1,6 @@
+u = input()
+p = input()
+KQ = (u == "admin" and p == "password123")
+print("True : PASS")
+print("False : Tên Đăng Nhập Hoặc Mật Khâu Không Chính Xác")
+print(KQ)
