@@ -1,0 +1,6 @@
+a = float(input("Nhập Giá Sản Phẩm : "))
+b = float(input("Nhập Số Lượng Sản Phẩm : "))
+TONG = (a*b) - ((a*b)*0.1)
+print("Tổng tiền hàng : ", (a*b))
+print("VAT", (a * b)*0.1)
+print("Tổng Số Tiền - Total",round(TONG, 2))
