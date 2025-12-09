@@ -1,0 +1,8 @@
+def tim_so_fibonacci(n):
+    if n == 0:
+        return 0
+    if n == 1 :
+        return 1 
+    return tim_so_fibonacci(n -1 )+ tim_so_fibonacci(n - 2)
+n = int(input("nhập n :"))
+print("số Fibonacci thứ ",n,"là :",tim_so_fibonacci(n))
