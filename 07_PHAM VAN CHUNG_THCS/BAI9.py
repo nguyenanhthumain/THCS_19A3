@@ -1,10 +1,8 @@
-n = float(input("Nhập số điện : "))
-sodu = n % 100
-print("Mã Tiền Điện : ", n/100)
-print("VD : Nếu mã là 2.1 => Bạn Thuộc Diện Mã 3")
-print("==================================")
-print("Mã 0 - Số Tiền Điện (VNĐ) : ", n * 1.678)
-print("Mã 1 - Số Tiền Điện (VNĐ) : ", ((n - sodu) * 1.678) + sodu * 1.734)
-print("Mã 2 - Số Tiền Điện (VNĐ) : ", (100 * 1.678) + ((n - 100) * 1.734))
-print("Mã 3 - Số Tiền Điện (VNĐ) : ", (100 * 1.678) + (100 * 1.734) + (sodu * 2.014))
-print("===============> DONE <===============")
+#Cach 1
+def tinh_tong_chu_so(n):
+    if(n < 10):
+        return n
+    else:
+        return (n % 10) + tinh_tong_chu_so(n // 10)
+n = int(input("Nhập số nguyên dương n: "))
+print(f"Tổng các chữ số của {n} là: {tinh_tong_chu_so(n)}")

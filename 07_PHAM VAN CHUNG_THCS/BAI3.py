@@ -1,3 +1,15 @@
-b = float(input("Nhập độ dài cạnh đáy : "))
-a = float(input("Nhập chiều cao : "))
-print("Diện tích tam giác : ", round(0.5 * (a * b), 1))
+def kiem_tra_so_armstrong(n):
+    str_n = str(n)
+    check = 0
+    for i in str_n:
+        digit = int(i)
+        check += digit**3
+    if check == n:
+        return True
+    else:  
+        return False
+n = int(input("Nhập số ngyuyên dương n : "))
+if kiem_tra_so_armstrong(n):
+    print(f"{n} là số Armstrong")
+else:
+    print(f"{n} không phải là số Armstrong")

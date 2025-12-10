@@ -1,7 +1,9 @@
-n = float(input("Nhập số tiền ban đầu : "))
-a = float(input("Lãi xuất hàng năm : "))
-b = a / 12
-c = a / 4
-print("Số tiền lãi một tháng : ", n * b)
-print("Số tiền lãi hai quý : ", n * c * 2)
-print("Số tiền lãi ba năm : ", n * a * 3)
+n = int(input("Nhập số nguyên dương n: "))
+luu = str(n)
+tram = ""
+for i in range(1, len(luu) + 1):
+    tram += luu[-i]
+if(str(n) == tram):
+    print(f"{n} là số đối xứng")
+else:
+    print(f"{n} không phải là số đối xứng")
