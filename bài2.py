@@ -1,9 +1,10 @@
-def giai_phuong_trinh_bac_nhat(a, b):
-    if b == 0:
-        if a == 0:
-            return "vô số nghiệm"
-        else:
-            return "vô nghiệm"
+s = input("Nhập chuỗi: ")
+n = int(input("Nhập n: "))
+
+word = ""
+for ch in s + " ":
+    if ch != " ":
+        word += ch
     else:
-        return "-b/a"
-print(giai_phuong_trinh_bac_nhat(2, 4))     
+        if len(word) > n:
+            print(word)

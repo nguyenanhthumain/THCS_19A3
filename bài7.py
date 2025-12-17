@@ -1,14 +1,7 @@
-def la_so_hoan_hao(n):
-    tong_uoc = 0
-    for i in range(1,n):
-        if n % i == 0 :
-            tong_uoc += 1 
-    return tong_uoc == n
-def tinh_tong_so_hoan_hao(a,b):
-    tong = 0 
-    for n in range (a,b+1):
-        if la_so_hoan_hao(n):
-            tong += n 
-    return tong
-a = int(input("nhập số nguyên dương a :"))
-b = int(input("nhập số nguyên dương b (>= a):"))
+a = list(map(int, input("Nhập list: ").split()))
+k = int(input("Nhập k: "))
+
+for i in range(len(a)):
+    for j in range(i + 1, len(a)):
+        if a[i] + a[j] == k:
+            print(a[i], a[j])

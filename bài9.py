@@ -1,7 +1,12 @@
-def tinh_tong_chu_so(n):
-    if n < 10:
-        return n
-    return n % 10 + tinh_tong_chu_so(n // 10)
-n = int(input("nhập số nguyên dương n :"))
-tong = tinh_tong_chu_so(n)
-print("tổng các chữ số là :", tong)
+n = int(input("Nhập n: "))
+a = []
+
+for i in range(n):
+    row = list(map(int, input().split()))
+    a.append(row)
+
+tong = 0
+for i in range(n):
+    tong += a[i][n - 1 - i]
+
+print(tong)

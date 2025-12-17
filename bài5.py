@@ -1,8 +1,13 @@
-def kiem_tra_so_doi_xung(n):
-    str_n = str(n)
-    return str_n[::-1]
-n = int(input("nhập số nguyên dương n :"))
-if kiem_tra_so_doi_xung(n):
-    print(" TRUE",n)
-else:
-    print("FALSE",n)
+a = list(map(int, input("Nhập list: ").split()))
+b = []
+
+for x in a:
+    found = False
+    for y in b:
+        if x == y:
+            found = True
+            break
+    if not found:
+        b.append(x)
+
+print(b)

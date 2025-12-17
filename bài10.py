@@ -1,16 +1,18 @@
-def tim_so_fibonacci(n):
-    if n == 0 :
-        return 0
-    elif n == 1 :
-        return 1
-    else:
-        return tim_so_fibonacci(n - 1) + tim_so_fibonacci(n - 2)
-print(tim_so_fibonacci(19))
-def tim_so_fibonacci(n):
-    if n == 0:
-        return 0
-    if n == 1 :
-        return 1 
-    return tim_so_fibonacci(n -1 )+ tim_so_fibonacci(n - 2)
-n = int(input("nhập n :"))
-print("số Fibonacci thứ ",n,"là :",tim_so_fibonacci(n))
+m, n = map(int, input("Nhập m n: ").split())
+a = []
+
+for i in range(m):
+    a.append(list(map(int, input().split())))
+
+max_sum = None
+row_max = 0
+
+for i in range(m):
+    s = 0
+    for j in range(n):
+        s += a[i][j]
+    if max_sum is None or s > max_sum:
+        max_sum = s
+        row_max = i
+
+print("Hàng:", row_max, "Tổng:", max_sum)
