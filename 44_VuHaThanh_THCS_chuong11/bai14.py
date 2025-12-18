@@ -1,0 +1,6 @@
+A = set(map(int, input().split()))
+B = set(map(int, input().split()))
+print("A - B:", {x for x in A if x not in B})
+print("B - A:", {x for x in B if x not in A})
+print("Giao:", {x for x in A if x in B})
+print("Hợp:", {x for x in A} | {x for x in B})
