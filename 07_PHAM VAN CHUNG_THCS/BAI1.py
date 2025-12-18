@@ -1,5 +1,14 @@
-def chuyen_doi_nhiet_do(do_c):
-    do_f = (9 * do_c / 5) + 32
-    return do_f
-c = int(input("Nhập Nhiệt Độ C : "))
-print("Nhiệt Độ F là : ", chuyen_doi_nhiet_do(c))
+n = input()
+chu = 0
+so = 0
+db = 0
+for i in n:
+    if(i.isalpha()): # Chữ cái
+        chu += 1
+    elif(i.isdigit()): # Chữ số
+        so += 1
+    else: # Ký tự đặc biệt
+        db += 1
+print("Chữ cái:", chu)
+print("Chữ số:", so)
+print("Ký tự đặc biệt:", db)

@@ -1,6 +1,10 @@
-def tinh_trung_binh_cong(a, b, c):
-    return (a + b + c) / 3 
-a = float(input("Nhập số thực a: "))
-b = float(input("Nhập số thực b: "))
-c = float(input("Nhập số thực c: "))
-print(f"Trung bình cộng của {a}, {b}, {c} là: {tinh_trung_binh_cong(a, b, c)}")
+n = [1,2,3,4,5,6,7,8,9,10]
+timmax = 0
+timmax2 = 0
+for i in range(len(n)):
+    if(n[i] > timmax):
+        timmax = n[i]
+for i in range(len(n)):
+    if(n[i] > timmax2 and n[i] < timmax):
+        timmax2 = n[i]
+print("Số lớn thứ hai trong danh sách là:", timmax2)

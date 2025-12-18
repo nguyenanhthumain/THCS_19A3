@@ -1,8 +1,11 @@
-#Cach 1
-def tinh_tong_chu_so(n):
-    if(n < 10):
-        return n
-    else:
-        return (n % 10) + tinh_tong_chu_so(n // 10)
-n = int(input("Nhập số nguyên dương n: "))
-print(f"Tổng các chữ số của {n} là: {tinh_tong_chu_so(n)}")
+n = int(input())
+A = []
+tong = 0
+for i in range(n):
+    mangphu = []
+    for j in range(n):
+        mangphu.append(int(input()))
+    A.append(mangphu)
+for i in range(n):
+    tong += A[n - i - 1][i]
+print(tong)

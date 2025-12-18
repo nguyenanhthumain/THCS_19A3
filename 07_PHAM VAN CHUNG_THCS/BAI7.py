@@ -1,18 +1,6 @@
-def so_hoan_hao(n):
-    tong = 0
-    for i in range(1, n):
-        if(n % i == 0):
-            tong += i
-    if(tong == n):
-        return True
-    else:
-        return False
-def tinh_tong_so_hoan_hao(a, b):
-    tong_hoan_hao = 0
-    for num in range(a, b + 1):
-        if so_hoan_hao(num):
-            tong_hoan_hao += num
-    return tong_hoan_hao
-a = int(input("Nhập số nguyên dương a: "))
-b = int(input("Nhập số nguyên dương b: "))
-print(f"Tổng các số hoàn hảo trong khoảng từ {a} đến {b} là: {tinh_tong_so_hoan_hao(a, b)}")
+n = int(input("Nhập số nguyên n: "))
+a = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+for i in range(len(a)):
+    for j in range(len(a)):
+        if(a[i] + a[j] == n and i != j):
+            print("Cặp số là:", a[i], "và", a[j], " Bằng n")

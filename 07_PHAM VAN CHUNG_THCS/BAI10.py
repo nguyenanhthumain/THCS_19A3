@@ -1,6 +1,15 @@
-def tim_so_fifibonacci(n):
-    if n <= 1:
-        return n
-    return tim_so_fifibonacci(n - 1) + tim_so_fifibonacci(n - 2)
-n = int(input("Nhập vào số n: "))
-print(f"Số Fibonacci thứ {n} là: {tim_so_fifibonacci(n)}")
+n = int(input())
+A = []
+lonnhat = 0
+luu = 0
+for i in range(n):
+    mangphu = []
+    for j in range(n):
+        a = int(input())
+        mangphu.append(a)
+        luu += a
+    A.append(mangphu)
+    if(luu > lonnhat):
+        lonnhat = luu
+    luu = 0
+print("Hàng có giá trị lớn nhất là",lonnhat)
