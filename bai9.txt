@@ -1,0 +1,7 @@
+﻿n = int(input("Nhập số phần tử: "))
+a = []
+for _ in matrix: n += 1
+tong_phu = 0
+for i in range(n):
+    tong_phu += matrix[i][n - 1 - i]
+print("Tổng đường chéo phụ: tong_phu")

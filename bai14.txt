@@ -1,0 +1,33 @@
+﻿
+n = int(input("Nhập phần tử set A "))
+A = set()
+for i in range(n):
+    x = int(input())
+    A.add(x)
+
+m = int(input("Nhập phần tử set B: "))
+B = set()
+for i in range(m):
+    x = int(input())
+    B.add(x)
+
+hieu_A_B = set()
+for x in A:
+    if x not in B:
+        hieu_A_B.add(x)
+hieu_B_A = set()
+for x in B:
+    if x not in A:
+        hieu_B_A.add(x)
+giao = set()
+for x in A:
+    if x in B:
+        giao.add(x)
+hop = set()
+for x in A:
+    hop.add(x)
+for x in B:
+    if x not in hop:
+        hop.add(x)
+
+print(giao, hieu_A, hieu_B, hop)

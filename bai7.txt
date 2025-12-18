@@ -1,0 +1,6 @@
+﻿a = []
+k = int(input("Nhập số phần tử: "))
+for i in range(len(a)):
+    for j in range(i + 1, len(a)):
+        if a[i] + a[j] == k:
+            print(a[i], a[j])

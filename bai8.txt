@@ -1,0 +1,9 @@
+﻿a = []
+k = int(input("Nhập số phần tử: "))
+n = len(a)
+k = k % n
+b = [0]*n
+for i in range(n):
+    b[(i + k) % n] = a[i]
+
+print(b)

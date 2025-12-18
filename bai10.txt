@@ -1,0 +1,20 @@
+﻿m = int(input())
+n = int(input())
+a = []
+
+for i in range(m):
+    a.append([int(x) for x in input().split()])
+
+max_sum = None
+row = 0
+
+for i in range(m):
+    s = 0
+    for j in range(n):
+        s += a[i][j]
+    if max_sum is None or s > max_sum:
+        max_sum = s
+        row = i
+
+print(row)
+

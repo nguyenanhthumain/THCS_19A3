@@ -1,0 +1,11 @@
+﻿def nhom_sinh_vien_theo_diem(diem_sinh_vien):
+    nhom_theo_diem = {}
+    for ten, diem in diem_sinh_vien.items():
+        if diem in nhom_theo_diem:
+            nhom_theo_diem[diem].append(ten)
+        else:
+            nhom_theo_diem[diem] = [ten]
+    return nhom_theo_diem
+print("Nhóm sinh viên theo điểm:")
+for diem in nhom:
+    print(diem, nhom[diem])

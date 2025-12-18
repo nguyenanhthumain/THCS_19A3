@@ -1,0 +1,21 @@
+﻿m = int(input())
+n = int(input())
+p = int(input())
+
+A = []
+B = []
+
+for i in range(m):
+    A.append([int(x) for x in input().split()])
+for i in range(n):
+    B.append([int(x) for x in input().split()])
+
+C = [[0]*p for _ in range(m)]
+
+for i in range(m):
+    for j in range(p):
+        for k in range(n):
+            C[i][j] += A[i][k] * B[k][j]
+
+print(C)
+

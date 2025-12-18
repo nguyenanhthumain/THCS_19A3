@@ -1,0 +1,14 @@
+﻿s = input("Nhập chuỗi: ")
+n = int(input("Nhập n: "))
+word = ""
+for char in s:
+    if char != " ":
+        word += char
+    else:
+        count = 0
+        for _ in word: count += 1
+        if count > n: print(word)
+        word = ""
+count = 0
+for _ in word: count += 1
+if count > n: print(word)
