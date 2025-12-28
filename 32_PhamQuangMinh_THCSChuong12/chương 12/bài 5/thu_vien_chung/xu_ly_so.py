@@ -1,0 +1,9 @@
+def kiemtrasonguyento(so):
+    if so < 2:
+        return False
+
+    for i in range(2, int(so ** 0.5) + 1):
+        if so % i == 0:
+            return False
+
+    return True
