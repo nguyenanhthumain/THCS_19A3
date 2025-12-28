@@ -1,0 +1,4 @@
+ID,tên sản phẩm,giá
+1,laptop,1200
+2,chuột máy tính,25
+3,bàn phím,75
