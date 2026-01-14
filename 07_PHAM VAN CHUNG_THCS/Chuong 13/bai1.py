@@ -1,0 +1,5 @@
+f = open("Chuong 13/vanban.txt", "r", encoding="utf-8")
+oidoioi = f.read()
+print(oidoioi)
+print("Số câu trong chuỗi = ", len(oidoioi.split()))
+f.close()
